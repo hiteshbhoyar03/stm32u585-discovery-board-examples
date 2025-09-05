@@ -1,0 +1,10 @@
+../Core/Src/ism330dhcx.c:21:19:IMU_Init	32	static
+../Core/Src/ism330dhcx.c:48:19:IMU_GetData	24	static
+../Core/Src/ism330dhcx.c:68:19:IMU_ConvertData	4	static
+../Core/Src/ism330dhcx.c:86:19:IMU_Calibrate	48	static
+../Core/Src/ism330dhcx.c:124:26:IMU_Write	32	static
+../Core/Src/ism330dhcx.c:129:26:IMU_Read	32	static
+../Core/Src/ism330dhcx.c:134:13:IMU_SetGyroConfig	24	static
+../Core/Src/ism330dhcx.c:143:13:IMU_SetAccelConfig	24	static
+../Core/Src/ism330dhcx.c:152:14:Get_Accel_Sensitivity	16	static
+../Core/Src/ism330dhcx.c:163:14:Get_Gyro_Sensitivity	16	static

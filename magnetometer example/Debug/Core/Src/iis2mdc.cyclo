@@ -1,0 +1,5 @@
+../Core/Src/iis2mdc.c:14:19:Mag_Init	3
+../Core/Src/iis2mdc.c:31:19:Mag_GetData	2
+../Core/Src/iis2mdc.c:42:19:MAG_ConvertData	1
+../Core/Src/iis2mdc.c:53:26:IIS2MDC_Write	1
+../Core/Src/iis2mdc.c:58:26:IIS2MDC_Read	1

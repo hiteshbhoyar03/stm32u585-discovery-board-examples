@@ -1,0 +1,5 @@
+../Core/Src/eeprom.c:5:19:EEPROM_WaitReady	16	static
+../Core/Src/eeprom.c:10:19:EEPROM_Write	48	static
+../Core/Src/eeprom.c:35:19:EEPROM_Read	32	static
+../Core/Src/eeprom.c:44:19:EEPROM_EraseChip	16	static
+../Core/Src/eeprom.c:49:19:EEPROM_Fill	88	static

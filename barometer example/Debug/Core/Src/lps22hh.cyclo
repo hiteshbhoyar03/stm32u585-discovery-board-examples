@@ -1,0 +1,6 @@
+../Core/Src/lps22hh.c:16:19:Baro_Init	3
+../Core/Src/lps22hh.c:45:19:Baro_GetData	3
+../Core/Src/lps22hh.c:65:26:LPS22HH_Write	1
+../Core/Src/lps22hh.c:69:26:LPS22HH_Read	1
+../Core/Src/lps22hh.c:76:7:getAltitude1	1
+../Core/Src/lps22hh.c:81:7:getAltitude2	1
